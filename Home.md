@@ -1,5 +1,5 @@
-**# Добро пожаловать на Star_Bank_teamwork wiki!**
-**## Краткое описание**
+# **Добро пожаловать на Star_Bank_teamwork wiki!**
+## **Краткое описание**
 Сервис который будет рекомендовать нашим клиентам новые банковские продукты.
 
 ## **Стэк технологий**
@@ -10,7 +10,7 @@
 * OpenAPI Swagger
 * Mockito
 
-**## Наша команда**
+## **Наша команда**
 [Марьяна Мусатова](https://github.com/MaryanaMusatova)
 [Павел Кочетков](https://github.com/pavel-koch)
 [Артем Васяткин](https://github.com/Artem-Vasyatkin)
