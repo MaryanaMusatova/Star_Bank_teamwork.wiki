@@ -7,34 +7,6 @@
 ---
 
 ### Диаграмма деятельности
-@startuml
-skinparam activityBackground #FFFFFF
-skinparam activityBorder #000000
-skinparam activityFontName Arial
-skinparam activityFontSize 14
-skinparam activityFontColor #000000
-skinparam activityBackgroundColor #E0E0E0
-skinparam activityBarColor #C0C0C0
-skinparam activityStartColor #C0C0C0
-skinparam activityEndColor #C0C0C0
-skinparam activityArrowColor #000000
-
-start
-:Получение запроса от пользователя;
-if (Пользователь использует API?) then (Да)
-  :Обработка запроса через API;
-  :Получение данных из базы данных;
-  :Получение данных из кэша;
-  :Генерация рекомендаций;
-  :Возврат рекомендаций пользователю;
-else (Нет)
-  :Обработка запроса через Telegram Bot;
-  :Получение данных из базы данных;
-  :Получение данных из кэша;
-  :Генерация рекомендаций;
-  :Возврат рекомендаций пользователю;
-endif
-stop
-@enduml
+![diagram](https://github.com/user-attachments/assets/15a09db6-7347-41f2-858a-0e5260a93c4d)
 
 ---
