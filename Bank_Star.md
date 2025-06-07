@@ -16,8 +16,10 @@
 - Swagger
 
 ### Исполнители
-- [Имя исполнителя 1]
-- [Имя исполнителя 2]
+- [Марьяна Мусатова](https://github.com/MaryanaMusatova)
+- [Павел Кочетков](https://github.com/pavel-koch)
+- [Артем Васяткин](https://github.com/Artem-Vasyatkin)
+- [Анвар Картакаев](https://github.com/Anvar-Kartakaev)
 
 ### Ссылки на другие документы
 - [Требования](requirements)
