@@ -1,24 +1,7 @@
 ## Описание архитектуры приложения
 
 ### Диаграмма компонентов
-```plantuml
-@startuml
-skinparam componentStyle uml2
-
-component "API" as API
-component "Telegram Bot" as TelegramBot
-component "Database (PostgreSQL)" as DB
-component "Cache (Caffeine)" as Cache
-component "External Services" as ExternalServices
-
-API --> DB
-API --> Cache
-TelegramBot --> DB
-TelegramBot --> Cache
-API --> ExternalServices
-TelegramBot --> ExternalServices
-
-@enduml
+![](https://www.plantuml.com/plantuml/png/POvDZeCm34RtEON5QcR1PWumOe1PLEg2Ybx0fOQYvWSbfcfltn2KAe9LukVtsIuSe-LPIU7kevxGeeBEgCbeqjpoInBuveyG7mZPNtF801tuDyLdaZGi-T9mw4VWwzIhaV62Zk2hCOu7I-tf-1q2TPbw5NOtBrNOzpHgMfK0K-l_oMGrIcZ9FiQEND0YZL08Vopa-U-o8txNMScLKTYYLOonxUoTlbzUaBxEIhu1)
 
 ---
 
