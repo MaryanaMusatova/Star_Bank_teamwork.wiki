@@ -1,7 +1,7 @@
 ## Описание архитектуры приложения
 
 ### Диаграмма компонентов
-```plantuml
+[```plantuml
 @startuml
 skinparam componentStyle uml2
 
@@ -18,7 +18,7 @@ TelegramBot --> Cache
 API --> ExternalServices
 TelegramBot --> ExternalServices
 
-@enduml
+@enduml]
 
 ### Диаграмма деятельности
 [Здесь должна быть диаграмма деятельности]
