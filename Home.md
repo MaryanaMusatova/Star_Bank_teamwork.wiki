@@ -20,7 +20,7 @@
 - [Анвар Картакаев](https://github.com/Anvar-Kartakaev)
 
 ### Ссылки на другие документы
-- [Требования](requirements)
+- [Требования](https://github.com/MaryanaMusatova/Star_Bank_teamwork/wiki/%D0%A2%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
 - [Архитектура](architecture)
 - [Документация API](api)
 
